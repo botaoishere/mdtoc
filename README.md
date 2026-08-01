@@ -26,7 +26,7 @@ mdtoc is one stdlib Python file. It rewrites the TOC between two HTML comment ma
 ## Install
 
 ```bash
-curl -O https://raw.githubusercontent.com/jamalishere/mdtoc/main/mdtoc.py
+curl -O https://raw.githubusercontent.com/botaoishere/mdtoc/main/mdtoc.py
 ```
 
 Python 3.8 or newer. No dependencies.
